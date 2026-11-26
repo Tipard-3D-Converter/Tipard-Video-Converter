@@ -36,7 +36,7 @@ Changing an extension by renaming a file performs neither conversion nor compati
 - Keep the original frame rate unless the delivery requirement calls for another rate.
 - Test the actual receiving device before processing the full collection.
 
-![Output profile selection for a clip destined for desktop and browser review](FOTO)
+![Output profile selection for a clip destined for desktop and browser review](docs/01.jpg)
 
 ## Stereo delivery has an extra geometry decision
 
@@ -68,7 +68,7 @@ Selecting one eye removes stereo presentation from the output copy.
 Converting a flat picture into a 3D effect involves a different operation.
 A layout conversion cannot recover a second camera viewpoint that was never recorded.
 
-![Stereo preview comparing side-by-side geometry with a single-eye inspection frame](FOTO)
+![Stereo preview comparing side-by-side geometry with a single-eye inspection frame](docs/02.jpg)
 
 ## Reference materials for understanding encoder interfaces
 
@@ -132,7 +132,7 @@ Place a text or image watermark where it remains readable at the final output si
 Inspect a moving background as well as a still frame.
 A mark that looks clear against one scene can disappear against another.
 
-![Crop and color review with neutral patches and a watermark positioned inside the frame](FOTO)
+![Crop and color review with neutral patches and a watermark positioned inside the frame](docs/03.jpg)
 
 ## Trial exports keep a batch predictable
 
